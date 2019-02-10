@@ -1,6 +1,6 @@
 # Introduction
 
-TODO
+This page describes what rules a developer should stick to when working on this project.
 
 # Workflow
 
