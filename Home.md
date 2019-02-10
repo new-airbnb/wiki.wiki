@@ -14,6 +14,6 @@ Frontend module repo: [kitchen-towel](https://github.com/new-airbnb/kitchen-towe
 
 ## How to Develop
 
-Please read and stick to [Rules to Follow When Using Git](https://github.com/new-airbnb/wiki/wiki/Rules-to-follow-when-using-Git).
+Please read and stick to our [Workflow](https://github.com/new-airbnb/wiki/wiki/Workflow).
 
 Please use Markdown to write Wiki pages and documentation. A very brief introduction to Markdown has been written [here](https://github.com/new-airbnb/wiki/wiki/About-Markdown). 
