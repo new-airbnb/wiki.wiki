@@ -73,7 +73,7 @@ Most important ones that will be strictly enforced when reviewing a pull request
 
 ## Frontend
 
-TODO: @xingweitian and @lyuboxin
+Here we are following the [Airbnb JavaScript code style](https://github.com/airbnb/javascript). More details will be released in the future.
 
 # <a name="Branching"></a>Branching
 
