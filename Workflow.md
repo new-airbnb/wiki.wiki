@@ -23,7 +23,7 @@ Not surprisingly, we'll use Git for version control throughout this project, inc
 - add
 - commit
 - push
-- reset (specifically, with the option --SOFT or --HARD)
+- reset (specifically, with the option --soft and --hard)
 - stash
 - pull
 - fetch
