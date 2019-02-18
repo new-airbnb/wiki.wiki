@@ -68,7 +68,7 @@ We also want to learn how to use docker and k8s if we still have available time.
 
 ## Schedule
 
-14 days for a sprint, and we will follow Agile development model.
+7 days for a sprint, and we will follow Agile development model.
 
 The goals of the first sprint:
 
