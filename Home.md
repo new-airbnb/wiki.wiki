@@ -2,15 +2,17 @@ Hello, this is the home page of the Wiki for our 19 Winter ECE 651 project "new-
 
 ## Links
 
-[Proposal](https://github.com/new-airbnb/wiki/wiki/Proposal).
+Project proposal: [Proposal](https://github.com/new-airbnb/wiki/wiki/Proposal).
 
-[Dashboards (kanban)](https://github.com/orgs/new-airbnb/projects).
+Kanban: [Dashboards](https://github.com/orgs/new-airbnb/projects).
 
 User stories repo: [kitchen](https://github.com/new-airbnb/kitchen).
 
 Backend module repo: [soy-sauce](https://github.com/new-airbnb/soy-sauce).
 
 Frontend module repo: [kitchen-towel](https://github.com/new-airbnb/kitchen-towel).
+
+Backend API documentation: [documentation](https://next.stoplight.io/birana/soy-sauce/version%2F1.0/soy-sauce%20back-end.oas2.yml?view=/)
 
 ## How to Develop
 
