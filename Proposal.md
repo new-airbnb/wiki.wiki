@@ -42,9 +42,8 @@ Our goal is to design and build a easy to use and multifunctional website with g
 
 ## Development
 
-<p align="justify">
 We will follow the iterative development model.
-
+<p align="justify">
 With respect to implementation, we will build a website. Git will be used to manage code in the development process. CI/CD will be set up using Travis. A online tool will be used to write documentation (specifically, back-end interface document). We will be using Github for its dashboard and issue tracker functionality.
 </p>
 
