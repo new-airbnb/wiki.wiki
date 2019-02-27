@@ -1,5 +1,11 @@
 Hello, this is the home page of the Wiki for our 19 Winter ECE 651 project "new-airbnb".
 
+## Why the name of our project is "new-airbnb"? It's weird!
+
+In order to pay tribute to the Silicon Valley.
+
+<img src="https://i.ytimg.com/vi/Km5XQxRrQvw/maxresdefault.jpg" width="400"/>
+
 ## Links
 
 Here are some useful links of our project:
