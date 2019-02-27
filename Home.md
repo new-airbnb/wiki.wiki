@@ -22,6 +22,8 @@ Here are some useful links of our project:
 
 * Backend API documentation: [documentation](https://next.stoplight.io/birana/soy-sauce/version%2F1.0/soy-sauce%20back-end.oas2.yml?view=/)
 
+* Method to debug frontend: [Debug Frontend](https://github.com/new-airbnb/wiki/wiki/Debug-Frontend)
+
 ## How to Develop
 
 Please read and stick to our [Workflow](https://github.com/new-airbnb/wiki/wiki/Workflow).
