@@ -2,7 +2,7 @@ Hello, this is the home page of the Wiki for our 19 Winter ECE 651 project "new-
 
 ## Why the name of our project is "new-airbnb"? It's weird!
 
-In order to pay tribute to the Silicon Valley.
+In order to pay tribute to the [Silicon Valley](https://en.wikipedia.org/wiki/Silicon_Valley_(TV_series)).
 
 <img src="https://i.ytimg.com/vi/Km5XQxRrQvw/maxresdefault.jpg" width="400"/>
 
