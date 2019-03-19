@@ -46,8 +46,6 @@ Bootstrap and jQuery will be used.
 
 The layout of pages will be designed using [LayoutIt](https://www.layoutit.com).
 
-TODO: @xingweitian and @lyuboxin
-
 # <a name="CodeStyle"></a>Code Style
 
 ## Comments
@@ -142,4 +140,4 @@ Good characteristics:
 
 # <a name="Tests"></a>Tests
 
-TODO:@zjq
+We use pytest to test our backend. Furthermore, we use coverage to test the coverage of the code.
